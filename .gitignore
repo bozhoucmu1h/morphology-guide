@@ -1,0 +1,10 @@
+# Claude Code local config
+.claude/
+
+# gstack local config
+.gstack/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
